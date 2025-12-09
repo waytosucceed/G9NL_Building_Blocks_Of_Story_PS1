@@ -1,0 +1,141 @@
+{
+  "heading": "G9_Building Blocks of a Story",
+  "topics": [
+    {
+      "heading": "Building Blocks of a Story: Conflict and Characters",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Who serves as the antagonist in this passage?<p style='font-size:1.8rem'>Daniel spent months preparing his invention for the science fair. On the morning of the competition, his rival sabotaged the display by loosening wires and mocking him in front of the judges. Daniel’s determination remained, but the deliberate interference tested his patience and pride. Though the invention was brilliant, the rival’s hostility created an atmosphere of doubt and frustration.</p>"
+    ],
+    "options": [
+      { "text": "The judges who failed to appreciate Daniel’s invention." },
+      { "text": "Daniel’s rival, who actively opposed and sabotaged him." },
+      { "text": "The invention itself, which malfunctioned on the day." },
+      { "text": "Daniel’s self-doubt prevented him from competing." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which type of conflict most clearly drives the theme of independence here?<p style='font-size:1.8rem'>Amira’s family wanted her to marry a wealthy landowner, but she longed to study medicine in the city. At night, she imagined healing the sick, yet each morning her mother reminded her of duty and tradition. Torn between personal ambition and family expectations, Amira realised that either choice would bring both freedom and loss. Her conflict shaped her view of independence.</p>"
+    ],
+    "options": [
+      { "text": "Character vs Character." },
+      { "text": "Character vs Society." },
+      { "text": "Character vs Self." },
+      { "text": "Character vs Nature." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which character serves as a foil in this passage?<p style='font-size:1.8rem'>Thomas approached every task cautiously, double-checking his notes before speaking. In contrast, his friend Lucas leapt into debates with fiery confidence, never hesitating to take risks. Their partnership revealed each other’s qualities more sharply: Thomas’s careful nature appeared even slower beside Lucas, while Lucas’s boldness looked reckless compared with Thomas’s steady patience. Their differences highlighted opposite approaches to every challenge.</p>"
+    ],
+    "options": [
+      { "text": "Thomas, because his cautious approach highlights Lucas’s boldness." },
+      { "text": "Lucas, because his confidence mirrors Thomas’s strengths exactly." },
+      { "text": "Thomas, because he undergoes a major transformation." },
+      { "text": "Lucas, because he avoids engaging in debates." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What outcome does the conflict create for Miriam?<p style='font-size:1.8rem'>After months of drought, the villagers argued over the last water reserves. Some wanted to ration strictly, while others demanded immediate use. Leaders quarrelled, but Miriam, a young villager, secretly carried water to her ill grandmother. When discovered, her act divided the community further. The conflict forced Miriam to confront both her loyalty to family and her responsibility to the group.</p>"
+    ],
+    "options": [
+      { "text": "It forces her to balance personal loyalty with communal duty." },
+      { "text": "It allows her to avoid responsibility by hiding her actions." },
+      { "text": "It resolves easily because everyone agrees on her decision." },
+      { "text": "It transforms her into the antagonist against the village leaders." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "How does conflict influence Jonas’s development?<p style='font-size:1.8rem'>Jonas dreaded public speaking, but when his team’s project faced cancellation, he volunteered to defend it before the board. His voice shook, yet with each sentence, his confidence grew. The challenge forced him to rely on skills he never trusted before. Though nervous, Jonas finished stronger than expected, discovering that conflict had transformed his fear into determination and leadership.</p>"
+    ],
+    "options": [
+      { "text": "It reveals his cowardice and reinforces his inability to lead." },
+      { "text": "It strengthens his confidence, helping him grow into a more determined leader." },
+      { "text": "It leaves him unchanged, still afraid and passive in front of others." },
+      { "text": "It isolates him from the team by showing his weakness." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "What type of conflict dominates this passage?<p style='font-size:1.8rem'>Elena received an invitation to perform her poetry at a prestigious festival. Although thrilled, she feared her strong political themes would spark controversy. At home, she debated whether to edit her work for safety or read it honestly and risk criticism. Her excitement was overshadowed by her private struggle between ambition and fear, even as public opportunity awaited her.</p>"
+    ],
+    "options": [
+      { "text": "Internal conflict — Elena is torn between honesty and fear of criticism." },
+      { "text": "External conflict — Elena is fighting openly with festival organisers." },
+      { "text": "External conflict — Elena struggles against harsh environmental conditions at the festival." },
+      { "text": "Internal conflict — Elena battles against her memory of a natural disaster." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "What is the function of the bystanders in this passage?<p style='font-size:1.8rem'>While James presented his case to the council, two bystanders whispered loudly, doubting his experience and mocking his confidence. Their words echoed across the chamber, fuelling the councillors’ scepticism. Though they were not leaders, their presence shifted the mood against James. Their role was small, yet their comments intensified his challenge and reminded him that even minor voices can alter outcomes.</p>"
+    ],
+    "options": [
+      { "text": "They act as protagonists, driving the main plot forward." },
+      { "text": "They serve as minor characters, influencing events without being central." },
+      { "text": "They are antagonists who directly battle James in a physical fight." },
+      { "text": "They are dynamic characters who experience significant growth." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "What theme does Sofia’s conflict highlight most clearly?<p style='font-size:1.8rem'>Sofia discovered her best friend had secretly taken credit for her research project. She felt betrayed but feared that exposing the truth would destroy their friendship. The tension between loyalty and justice consumed her thoughts. Through this conflict, the deeper theme of honesty versus personal bonds emerged, forcing Sofia to consider what mattered more: truth or preserving fragile trust.</p>"
+    ],
+    "options": [
+      { "text": "The balance between truth and loyalty in relationships." },
+      { "text": "The danger of natural disasters destroying academic work." },
+      { "text": "The influence of technology on modern friendships." },
+      { "text": "The need for governments to regulate research." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What primarily motivates Leo in this conflict?<p style='font-size:1.8rem'>Leo challenged the mayor’s plan to demolish the local library, not because he loved books, but because his late mother had worked there. To others, it looked like a civic battle over resources, but Leo’s true motivation was personal. His grief and pride pushed him into open conflict, shaping both his stance and the community’s view of him.</p>"
+    ],
+    "options": [
+      { "text": "Civic duty and passion for public education." },
+      { "text": "Personal grief and emotional attachment to his mother’s memory." },
+      { "text": "Desire for political recognition from the community." },
+      { "text": "A financial reward offered by the council’s opponents." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which best describes Clara’s character type?<p style='font-size:1.8rem'>Clara once laughed at the idea of leading her classmates, preferring to stay silent in the back row. When her peers elected her unexpectedly, she resisted at first. Yet, as challenges arose, she discovered strength in her voice and vision. By the end of the term, Clara had transformed into a confident speaker and an effective, respected leader.</p>"
+    ],
+    "options": [
+      { "text": "Static character — she remains unchanged from start to finish." },
+      { "text": "Dynamic character — she grows from shy silence into confident leadership." },
+      { "text": "Antagonist — she opposes the class and undermines progress." },
+      { "text": "Minor character — she plays no significant role in events." }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
